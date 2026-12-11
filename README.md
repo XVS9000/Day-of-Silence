@@ -1,6 +1,6 @@
 # Day of Silence
 
-The Day of Silence is a zombie-survival horror game based around the mechanics of Space Invaders and the Oregon Trail. The concept itself was creaeted by me.
+The Day of Silence is a zombie-survival horror game based around the mechanics of Space Invaders and the Oregon Trail. The concept itself was created by me.
 
 Play as an unnamed protagonist as you prepare yourself to take on a horde during the upcoming blood moon. 
 Will you survive? Or will you go on to join those who've fallen before you?
