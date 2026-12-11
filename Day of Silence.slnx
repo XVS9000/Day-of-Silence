@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Day of Silence.vcxproj" Id="ea054de8-19ca-46bc-bee7-4903ac6677e5" />
+</Solution>
