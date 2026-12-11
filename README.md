@@ -11,4 +11,6 @@ All music and artwork was created by me without the usage or assistance of AI.
 
 Credits to Jeffery Kesselman, GeeksForGeeks.com, and Reddit for helping me work with the hellspawn that is C++. Thanks guys!
 
+Controls are WASD to move, and Space to shoot.
+
 Have fun!
